@@ -4554,5 +4554,22 @@
     "hope": null,
     "source": "https://x.com/eajene/status/2056985271304872304",
     "auto": true
+  },
+  {
+    "id": "va269",
+    "platform": "twitter",
+    "handle": "@FT",
+    "area": "Nairobi",
+    "role": "Financial Times",
+    "theme": "transport",
+    "mood": "frustration",
+    "likes": 117,
+    "retweets": 24,
+    "views": 191516,
+    "timestamp": "Sep 1, 2026",
+    "text": "After pushing its expected completion date back from 2024 to 2026, Transport for London has promised all of the Tube’s 121 subterranean stations and its tunnel system will have full 4G or 5G coverage by the end of this year.",
+    "hope": null,
+    "source": "https://x.com/FT/status/2094711909337477429",
+    "auto": true
   }
 ]
